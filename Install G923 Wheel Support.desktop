@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Install Logitech G923 Wheel Support
+Comment=One-time permanent SteamOS setup for Logitech G923 SE (Xbox/PC)
+Icon=input-gaming
+Terminal=true
+Exec=bash -c 'DIR="$(dirname "%k")"; bash "$DIR/setup-g923-permanent.sh"; echo ""; read -rp "Press Enter to close..."'
+Categories=Game;Utility;
