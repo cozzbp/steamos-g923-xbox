@@ -138,11 +138,9 @@ lsusb | grep -i 046d || true
 cat <<'EOF'
 
 ====================================================================
-READY TO DRIVE! (Zero DKMS — survives SteamOS updates automatically)
+Setup complete! (Zero DKMS — survives SteamOS updates automatically)
 ====================================================================
-One-time game setting in Steam for American Truck Simulator:
-  1. ATS -> Properties -> Controller -> Disable Steam Input
-  2. In ATS -> Options -> Controls -> select G923 Wheel & enable Force Feedback
-
-Your kids can now just plug in the wheel and play!
+Per-game Steam setup (e.g. American Truck Simulator):
+  1. Game -> Properties -> Controller -> Disable Steam Input
+  2. In-game -> Options -> Controls -> select Logitech G923 & enable Force Feedback
 EOF
