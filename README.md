@@ -15,9 +15,13 @@ curl -fsSL https://raw.githubusercontent.com/cozzbp/steamos-g923-xbox/main/setup
 *(If you have never set a sudo password on your Steam Deck, run `passwd` in Konsole first.)*
 
 ### One-Time Game Setup (American Truck Simulator & other sims)
-1. In Steam, open the game → **Properties** → **Controller** → **Disable Steam Input**.
-2. Plug in the G923's wall power brick + USB cable to your dock.
-3. Launch the game → **Options** → **Controls** → select **Logitech G923 Racing Wheel** and enable **Force Feedback**.
+1. In Steam, open ATS → **Properties** → **Compatibility** → force **Proton Experimental** (recommended for Force Feedback).
+2. In Steam, open ATS → **Properties** → **Controller** → **Disable Steam Input**.
+3. *(Optional)* Install the pre-configured G923 + 3-pedal + 6-speed/R H-shifter `controls.sii` into all local ATS profiles:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/cozzbp/steamos-g923-xbox/main/install-ats-controls.sh | bash
+```
 
 ### What Works Out of the Box
 - Automatic Xbox → PC mode switching (`046d:c26d` → `046d:c26e`) on plug-in and boot (async `systemd-run`, safe for Steam Deck/handheld internal USB controllers).
