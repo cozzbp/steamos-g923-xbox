@@ -140,7 +140,9 @@ cat <<'EOF'
 ====================================================================
 Setup complete! (Zero DKMS — survives SteamOS updates automatically)
 ====================================================================
-Per-game Steam setup (e.g. American Truck Simulator):
-  1. Game -> Properties -> Controller -> Disable Steam Input
-  2. In-game -> Options -> Controls -> select Logitech G923 & enable Force Feedback
+Per-game Steam setup (American Truck Simulator):
+  1. Properties -> Compatibility -> Force "Proton Experimental"
+     (Required for Logitech Force Feedback; Native Linux ATS breaks FFB)
+  2. Properties -> Controller -> Disable Steam Input
+  3. In-game -> Options -> Controls -> select Logitech G923 & enable Force Feedback
 EOF
