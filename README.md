@@ -42,10 +42,10 @@ curl -fsSL https://raw.githubusercontent.com/cozzbp/steamos-g923-xbox/main/insta
 | **Left / Right Paddles** | Left / Right Turn Signals |
 | **D-Pad Left / Right / Up / Down** | Look Left / Right / Up / Center |
 | **A / B / Y** | Activate / Parking Brake / Headlights |
-| **Menu / View** | Engine Start-Stop / Cycle Camera |
+| **Menu / View** | Pause Menu (Esc) / Cycle Camera |
 | **`+` / `-`** | Cruise Control Speed Up / Down |
 | **Red Dial (Right / Left / Push)** | Retarder Up / Down / Cruise Control On-Off |
-| **RSB / LSB** | Engine Brake (Jake Brake) / Wipers |
+| **RSB / LSB** | Engine Start-Stop / Wipers |
 
 ---
 
